@@ -1,11 +1,19 @@
 # OpenSCToken: Use OpenSC in CryptoTokenKit
 
+> **StampIT on a Mac:** to install everything you need for a StampIT card, download the installer from the
+> [latest release](https://github.com/ekimir/OpenSCToken-stampit/releases/latest) and follow
+> [`STAMPIT.md`](STAMPIT.md). / За да използвате карта на StampIT на своя Mac, изтеглете инсталатора от
+> [последната версия](https://github.com/ekimir/OpenSCToken-stampit/releases/latest) и следвайте
+> [`STAMPIT.md`](STAMPIT.md).
+>
 > **Fork notice (`stampit` branch):** this fork carries patches for Bulgarian
-> StampIT qualified-signature cards (IAS-ECC, IDEMIA) — see
-> [`patches/README.md`](patches/README.md) for what changed and why. Builds are
-> produced by the GitHub Actions workflow in
-> [`.github/workflows/build.yml`](.github/workflows/build.yml) against a pinned
+> StampIT qualified-signature cards (IAS-ECC by IDEMIA and Gemalto IDPrime 940). See
+> [`patches/README.md`](patches/README.md) for what changed and why. The GitHub Actions workflow in
+> [`.github/workflows/build.yml`](.github/workflows/build.yml) builds the app against a pinned
 > OpenSC commit. Upstream: <https://github.com/frankmorgner/OpenSCToken>.
+>
+> Installer 1.2.2 contains the build of commit `f2503d9`, which we tested with the IDPrime 940. The branch has a
+> later change to the same code (`1a6b1f9`) that nobody has tried with a card yet.
 
 CryptoTokenKit is Apple's take on programmatic access to smart cards and other tokens. It provides both low level access to tokens (comparable with PC/SC) and high level access for system wide integration of a token (comparable with Windows Smart Card Minidriver).
 
