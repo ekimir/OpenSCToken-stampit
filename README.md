@@ -12,7 +12,7 @@
 > [`.github/workflows/build.yml`](.github/workflows/build.yml) builds the app against a pinned
 > OpenSC commit. Upstream: <https://github.com/frankmorgner/OpenSCToken>.
 >
-> Installer 1.2.2 contains the build of commit `f2503d9`, which we tested with the IDPrime 940. The branch has a
+> Installer 1.2.3 contains the build of commit `f2503d9`, which we tested with the IDPrime 940. The branch has a
 > later change to the same code (`1a6b1f9`) that nobody has tried with a card yet.
 
 CryptoTokenKit is Apple's take on programmatic access to smart cards and other tokens. It provides both low level access to tokens (comparable with PC/SC) and high level access for system wide integration of a token (comparable with Windows Smart Card Minidriver).
