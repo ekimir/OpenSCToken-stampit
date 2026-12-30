@@ -1,4 +1,4 @@
-# Stampit Smart Card Suite 1.2.2
+# Stampit Smart Card Suite 1.2.3
 
 [Български](#български) | [English](#english)
 
@@ -24,7 +24,7 @@
 
 ### Инсталиране
 
-1. Отворете [страницата на версията](https://github.com/ekimir/OpenSCToken-stampit/releases/tag/v1.2.2). В края на страницата, под Assets, щракнете върху `StampitSmartCard-1.2.2.pkg`. Останалите файлове не ви трябват.
+1. Отворете [страницата на версията](https://github.com/ekimir/OpenSCToken-stampit/releases/tag/v1.2.3). В края на страницата, под Assets, щракнете върху `StampitSmartCard-1.2.3.pkg`. Останалите файлове не ви трябват.
 2. Отворете изтегления файл с двойно щракване. macOS ще откаже да го отвори, защото Apple не е проверила пакета. Натиснете Done, а не Move to Trash.
 3. Разрешете пакета:
    - При macOS 15 и по-нови версии отворете System Settings от менюто с ябълката, после Privacy & Security, и слезте до раздела Security. До името на пакета натиснете Open Anyway и потвърдете с паролата си.
@@ -62,7 +62,7 @@
 
 ### Какво сме изпробвали
 
-Изпробвахме програмите от версия 1.2.2 поотделно, на един Mac с процесор на Apple и с новата карта на StampIT (Gemalto IDPrime 940).
+Изпробвахме програмите от версия 1.2.3 поотделно, на един Mac с процесор на Apple и с новата карта на StampIT (Gemalto IDPrime 940).
 
 | Какво | Резултат |
 |---|---|
@@ -72,7 +72,7 @@
 | Поправката на съобщението „Липсващо/Променено устройство“ | първият ѝ вариант работи в пробите с картата; крайният е преминал автоматичните тестове, но още не е изпробван в самия портал |
 | Firefox и Търговският регистър с новата карта | още не са изпробвани |
 | По-старата карта на StampIT | работи с версия 1.1.0, с тази още не е изпробвана |
-| Инсталаторът | версия 1.2.1 се инсталира успешно на втори Mac, декември 2026 г.; версия 1.2.2 се инсталира със същите стъпки |
+| Инсталаторът | версия 1.2.1 се инсталира успешно на втори Mac, декември 2026 г.; версия 1.2.3 се инсталира със същите стъпки |
 | Програмата за премахване | изпробвахме стъпките ѝ върху копие на папките, но още не сме я пускали на истински компютър |
 
 ### Какво добавя пакетът на вашия Mac
@@ -123,7 +123,7 @@ After you install the package, you can:
 
 ### Install
 
-1. Open the [release page](https://github.com/ekimir/OpenSCToken-stampit/releases/tag/v1.2.2). At the end of the page, under Assets, click `StampitSmartCard-1.2.2.pkg`. You do not need the other files.
+1. Open the [release page](https://github.com/ekimir/OpenSCToken-stampit/releases/tag/v1.2.3). At the end of the page, under Assets, click `StampitSmartCard-1.2.3.pkg`. You do not need the other files.
 2. Double-click the downloaded file. macOS refuses to open it, because Apple has not checked this package. Click Done, not Move to Trash.
 3. Allow the package:
    - On macOS 15 or later, open System Settings from the Apple menu, then Privacy & Security, and scroll to Security. Click Open Anyway next to the name of the package and confirm with your password.
@@ -161,7 +161,7 @@ Before your first important document, sign a test PDF in Acrobat, because `stamp
 
 ### What we have tried
 
-We tried the programs of version 1.2.2 one by one, on one Mac with an Apple processor and with the new StampIT card (Gemalto IDPrime 940).
+We tried the programs of version 1.2.3 one by one, on one Mac with an Apple processor and with the new StampIT card (Gemalto IDPrime 940).
 
 | What | Result |
 |---|---|
@@ -171,7 +171,7 @@ We tried the programs of version 1.2.2 one by one, on one Mac with an Apple proc
 | The fix for the "missing or changed device" message | its first version works in tests with the card; the final one has passed the automated tests, but we have not tried it in the portal yet |
 | Firefox and the Commercial Register with the new card | not tried yet |
 | The older StampIT card | works with version 1.1.0, not tried with this one yet |
-| The installer | version 1.2.1 installed successfully on a second Mac, December 2026; version 1.2.2 installs with the same steps |
+| The installer | version 1.2.1 installed successfully on a second Mac, December 2026; version 1.2.3 installs with the same steps |
 | The uninstaller | we tried its steps on a copy of the folders, but have not run it on a real computer yet |
 
 ### What the package adds to your Mac
